@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/styles/tokens.css" />
+    <link rel="stylesheet" href="/src/styles/app.css" />
+    <link rel="stylesheet" href="/src/styles/recorder.css" />
+    <title>WSS</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+
+  <body>
+    <header class="titlebar">
+      <div class="drag" data-tauri-drag-region>
+        <button class="tb-btn" id="back" title="Back" aria-label="Back"><i class="icon">&#xE72B;</i></button>
+        <button class="tb-btn" id="forward" title="Forward" aria-label="Forward"><i class="icon">&#xE72A;</i></button>
+        <div class="live" id="live" role="status"></div>
+      </div>
+      <div class="caption">
+        <button id="win-min" title="Minimize" aria-label="Minimize"><i class="icon">&#xE921;</i></button>
+        <button id="win-close" class="close" title="Close" aria-label="Close"><i class="icon">&#xE8BB;</i></button>
+      </div>
+    </header>
+
+    <div class="shell" id="shell">
+      <nav class="nav">
+        <a class="nav-item" href="#/record" title="Record"><i class="icon">&#xE714;</i><span class="label">Record</span></a>
+        <a class="nav-item" href="#/stream" title="Stream"><i class="icon">&#xE93E;</i><span class="label">Stream</span></a>
+        <a class="nav-item" href="#/audio" title="Audio recorder"><i class="icon">&#xE720;</i><span class="label">Audio recorder</span></a>
+        <a class="nav-item" href="#/recordings" title="Recordings"><i class="icon">&#xE8F1;</i><span class="label">Recordings</span></a>
+        <div class="nav-spacer"></div>
+        <div class="nav-sep" role="separator"></div>
+        <a class="nav-item" href="#/settings" title="Settings"><i class="icon">&#xE713;</i><span class="label">Settings</span></a>
+      </nav>
+      <main class="content" id="content"></main>
+    </div>
+  </body>
+</html>
